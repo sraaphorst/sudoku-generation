@@ -23,3 +23,10 @@ enable_testing()
 add_executable(sudoku-tests tests/tests.cpp)
 target_link_libraries(sudoku-tests PRIVATE sudoku)
 add_test(NAME sudoku-tests COMMAND sudoku-tests)
+
+add_executable(sudoku-rectangular src/rectangular.cpp)
+target_link_libraries(sudoku-rectangular PRIVATE sudoku)
+
+add_executable(rectangular-tests tests/rectangular.cpp)
+target_link_libraries(rectangular-tests PRIVATE sudoku)
+add_test(NAME rectangular-tests COMMAND rectangular-tests)
