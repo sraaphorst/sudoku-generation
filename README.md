@@ -89,6 +89,6 @@ the results and the licenses as `OUT/sudoku-catalog-v1.tar.xz`. Once it is unpac
 ## License
 
 The code is under the [MIT License](LICENSE). The catalog data (the `band*.sud` files and the
-contents of `results/`) is under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with the full text in
+contents of `results/`) is dedicated to the public domain under
+[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), with the full text in
 [LICENSE-DATA](LICENSE-DATA).
