@@ -80,6 +80,19 @@ generating it took 5 minutes and verifying it 4.5 minutes. Both checks above mat
 `results/` holds the totals, the number of grids per band class, and the SHA-256 checksums of
 the catalog files.
 
+## 8x8 grids
+
+`sudoku-rectangular` does the same for small grids with rectangular boxes. For 8x8 grids with
+2x4 boxes there are 1,673,187 classes, written as a 112 MB text file in about 6 seconds:
+
+```
+build/sudoku-rectangular 2x4 generate FILE
+build/sudoku-rectangular 2x4 verify FILE
+```
+
+The file, the symmetry group and the checks are described in [docs/8x8.md](docs/8x8.md). This
+catalog is published separately, and `tools/package-8x8.sh FILE OUT` builds its archive.
+
 ## Data archive
 
 `tools/package.sh DIR OUT` bundles the catalog in `DIR` with the documentation, the Python reader,
@@ -88,7 +101,7 @@ the results and the licenses as `OUT/sudoku-catalog-v1.tar.xz`. Once it is unpac
 
 ## License
 
-The code is under the [MIT License](LICENSE). The catalog data (the `band*.sud` files and the
-contents of `results/`) is under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with the full text in
+The code is under the [MIT License](LICENSE). The catalog data (the `band*.sud` files, the
+8x8 catalog and the contents of `results/`) is dedicated to the public domain under
+[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), with the full text in
 [LICENSE-DATA](LICENSE-DATA).
