@@ -107,7 +107,7 @@ the results and the licenses as `OUT/sudoku-catalog-v1.tar.xz`. Once it is unpac
 If you use the 9x9 catalog, please cite:
 
 > Raaphorst, Sebastian (2026). *A complete catalog of the 5,472,730,538 essentially different
-> 9×9 Sudoku grids* (version 1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25162190
+> 9×9 Sudoku grids* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25162190
 
 ```bibtex
 @dataset{raaphorst_sudoku_2026,
@@ -115,7 +115,6 @@ If you use the 9x9 catalog, please cite:
   title     = {A complete catalog of the 5,472,730,538 essentially different 9×9 {Sudoku} grids},
   year      = {2026},
   publisher = {Zenodo},
-  version   = {1.0},
   doi       = {10.5281/zenodo.25162190}
 }
 ```
