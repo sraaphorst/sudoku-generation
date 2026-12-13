@@ -94,7 +94,8 @@ build/sudoku-rectangular 2x4 verify FILE
 ```
 
 The file, the symmetry group and the checks are described in [docs/8x8.md](docs/8x8.md). This
-catalog is published separately, and `tools/package-8x8.sh FILE OUT` builds its archive.
+catalog is published separately as
+[10.5281/zenodo.25166959](https://doi.org/10.5281/zenodo.25166959), and `tools/package-8x8.sh FILE OUT` builds its archive.
 
 ## Data archive
 
@@ -116,6 +117,21 @@ If you use the 9x9 catalog, please cite:
   year      = {2026},
   publisher = {Zenodo},
   doi       = {10.5281/zenodo.25162190}
+}
+```
+
+For the 8x8 catalog:
+
+> Raaphorst, Sebastian (2026). *A complete catalog of the 1,673,187 essentially different
+> 8×8 Sudoku grids with 2×4 boxes* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25166959
+
+```bibtex
+@dataset{raaphorst_sudoku_8x8_2026,
+  author    = {Raaphorst, Sebastian},
+  title     = {A complete catalog of the 1,673,187 essentially different 8×8 {Sudoku} grids with 2×4 boxes},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25166959}
 }
 ```
 
