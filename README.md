@@ -79,3 +79,16 @@ generating it took 5 minutes and verifying it 4.5 minutes. Both checks above mat
 
 `results/` holds the totals, the number of grids per band class, and the SHA-256 checksums of
 the catalog files.
+
+## Data archive
+
+`tools/package.sh DIR OUT` bundles the catalog in `DIR` with the documentation, the Python reader,
+the results and the licenses as `OUT/sudoku-catalog-v1.tar.xz`. Once it is unpacked, run
+`shasum -a 256 -c ../results/SHA256SUMS` in `catalog/` to check the files.
+
+## License
+
+The code is under the [MIT License](LICENSE). The catalog data (the `band*.sud` files and the
+contents of `results/`) is under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with the full text in
+[LICENSE-DATA](LICENSE-DATA).
