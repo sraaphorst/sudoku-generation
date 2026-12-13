@@ -4,6 +4,9 @@ Generates a catalog of all 5,472,730,538 essentially different 9x9 Sudoku grids:
 canonical grid for each class under permuting rows, columns, bands and stacks, transposing,
 and relabelling the digits.
 
+The catalog is available from Zenodo:
+[10.5281/zenodo.25162190](https://doi.org/10.5281/zenodo.25162190).
+
 ## Build
 
 Needs CMake 3.24 and a C++20 compiler (tested with Apple clang 21 on Apple Silicon).
@@ -98,6 +101,23 @@ catalog is published separately, and `tools/package-8x8.sh FILE OUT` builds its 
 `tools/package.sh DIR OUT` bundles the catalog in `DIR` with the documentation, the Python reader,
 the results and the licenses as `OUT/sudoku-catalog-v1.tar.xz`. Once it is unpacked, run
 `shasum -a 256 -c ../results/SHA256SUMS` in `catalog/` to check the files.
+
+## Citation
+
+If you use the 9x9 catalog, please cite:
+
+> Raaphorst, Sebastian (2026). *A complete catalog of the 5,472,730,538 essentially different
+> 9×9 Sudoku grids* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25162190
+
+```bibtex
+@dataset{raaphorst_sudoku_2026,
+  author    = {Raaphorst, Sebastian},
+  title     = {A complete catalog of the 5,472,730,538 essentially different 9×9 {Sudoku} grids},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25162190}
+}
+```
 
 ## License
 
